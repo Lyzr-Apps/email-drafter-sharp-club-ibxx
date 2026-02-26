@@ -1,0 +1,16 @@
+{
+  "agent_name": "Email Campaign Coordinator",
+  "agent_id": "69a032d6f8abd4bd5d76b5a4",
+  "description": "Coordinates the drafting workflow \u2014 receives user brief, routes to drafting sub-agent, and returns the polished draft for review",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "subject": "string",
+    "body": "string"
+  },
+  "example_response": {
+    "subject": "The email subject line",
+    "body": "The full email body text"
+  }
+}

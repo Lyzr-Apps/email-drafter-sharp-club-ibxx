@@ -1,0 +1,26 @@
+{
+  "agent_name": "Email Delivery Agent",
+  "agent_id": "69a032ed46d462ee9ae70482",
+  "agent_type": "independent",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "status": {
+      "type": "string",
+      "description": "The delivery status (sent, failed, etc)"
+    },
+    "recipient_email": {
+      "type": "string",
+      "description": "The email address the message was sent to"
+    },
+    "message": {
+      "type": "string",
+      "description": "Confirmation or error message"
+    }
+  },
+  "sample_response": {
+    "status": "sent",
+    "recipient_email": "sarah@example.com",
+    "message": "Email successfully sent to sarah@example.com with subject: Unlock 30% Savings on Your Next Order"
+  }
+}

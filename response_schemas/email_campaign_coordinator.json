@@ -1,0 +1,21 @@
+{
+  "agent_name": "Email Campaign Coordinator",
+  "agent_id": "69a032d6f8abd4bd5d76b5a4",
+  "agent_type": "manager",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "subject": {
+      "type": "string",
+      "description": "The email subject line"
+    },
+    "body": {
+      "type": "string",
+      "description": "The full email body text"
+    }
+  },
+  "sample_response": {
+    "subject": "Unlock 30% Savings on Your Next Order",
+    "body": "Hi Sarah,\n\nI hope this message finds you well! As a valued customer, we wanted to share an exclusive offer just for you.\n\nFor a limited time, enjoy 30% off your next purchase. Whether you're looking to upgrade your toolkit or explore our newest arrivals, now is the perfect time.\n\nUse code SAVE30 at checkout before March 15th.\n\nLooking forward to helping you find exactly what you need!\n\nBest regards,\nThe Marketing Team"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "agents": {
+    "email_campaign_coordinator": {
+      "agent_id": "69a032d6f8abd4bd5d76b5a4",
+      "type": "manager",
+      "managed_agents": ["69a032c9784e34bde20926e3"]
+    },
+    "email_drafting_agent": {
+      "agent_id": "69a032c9784e34bde20926e3",
+      "type": "sub-agent"
+    },
+    "email_delivery_agent": {
+      "agent_id": "69a032ed46d462ee9ae70482",
+      "type": "independent",
+      "tools": ["GMAIL_SEND_EMAIL"]
+    }
+  }
+}

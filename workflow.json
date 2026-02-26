@@ -1,0 +1,52 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Campaign Brief Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Email Campaign Coordinator",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "drafting_agent",
+      "type": "Agent",
+      "label": "Email Drafting Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "delivery_agent",
+      "type": "Agent",
+      "label": "Email Delivery Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Email Sent",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "drafting_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "delivery_agent"
+    },
+    {
+      "source": "delivery_agent",
+      "target": "output_node"
+    }
+  ]
+}

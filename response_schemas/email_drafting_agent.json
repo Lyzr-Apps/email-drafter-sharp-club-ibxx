@@ -1,0 +1,21 @@
+{
+  "agent_name": "Email Drafting Agent",
+  "agent_id": "69a032c9784e34bde20926e3",
+  "agent_type": "sub-agent",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "subject": {
+      "type": "string",
+      "description": "The email subject line"
+    },
+    "body": {
+      "type": "string",
+      "description": "The full email body text"
+    }
+  },
+  "sample_response": {
+    "subject": "Exclusive Early Access: Our Spring Collection Is Here",
+    "body": "Dear Alex,\n\nSpring is just around the corner, and we wanted you to be the first to know about our brand-new collection.\n\nAs one of our most loyal customers, you get exclusive early access before our official launch next week. Here are the highlights:\n\n- Fresh designs inspired by the latest trends\n- Sustainable materials you can feel good about\n- Prices starting at just $29.99\n\nBrowse the collection now and use code SPRING24 for an extra 15% off your first order.\n\nShop Now: [link]\n\nWarm regards,\nThe Style Team"
+  }
+}
